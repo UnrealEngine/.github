@@ -29,7 +29,7 @@ Please note:
 
 ---
 
-# LicensingOpen Source Repositories
+# Licensing Open Source Repositories
 
 Open source repositories in this organization are clearly labeled with the `open-source` topic and are licensed under their respective open source licenses (MIT, Apache 2.0, etc.)
 
